@@ -123,7 +123,7 @@ npm run type-check   # TypeScript type checking
 - 🌐 **GitHub**: [@JehadurRE](https://github.com/JehadurRE)
 - 💼 **LinkedIn**: [Md. Jehad](https://linkedin.com/in/jehadurre)
 - 📧 **Email**: contact@jehadur.dev
-- 🐦 **Twitter**: [@JehadurRE](https://twitter.com/JehadurRE)
+- **X**: [@jehadur_rahman](https://x.com/jehadur_rahman)
 
 ### Expertise
 - **Full-Stack Development** (React, Node.js, TypeScript)
@@ -237,7 +237,6 @@ Need help or have questions?
 
 - 📖 **Documentation**: [Project Wiki](https://github.com/JehadurRE/syloti-nagri-bangla-translator/wiki)
 - 🐛 **Issues**: [GitHub Issues](https://github.com/JehadurRE/syloti-nagri-bangla-translator/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/JehadurRE/syloti-nagri-bangla-translator/discussions)
 
 ## 🌟 Show Your Support
 
