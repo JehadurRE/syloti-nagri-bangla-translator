@@ -10,6 +10,15 @@
 
 A comprehensive, free online platform for converting between **Bangla**, **Syloti Nagri**, and **Phonetic** scripts. Learn the beautiful Sylheti language with interactive tools, practice exercises, and educational resources.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Syloti Nagri Converter demo: a Bangla sentence is typed in the converter, then the script is switched to show Syloti Nagri examples" width="820" />
+</p>
+
+<p align="center">
+  Demo recorded with rolltape (<a href="demo/demo.tape"><code>demo/demo.tape</code></a>).
+  Poster frame: <a href="docs/demo.png"><code>docs/demo.png</code></a>.
+</p>
+
 ## 🌟 Features
 
 ### 🔄 **Script Conversion Tools**
