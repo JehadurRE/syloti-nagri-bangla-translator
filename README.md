@@ -11,7 +11,7 @@
 A comprehensive, free online platform for converting between **Bangla**, **Syloti Nagri**, and **Phonetic** scripts. Learn the beautiful Sylheti language with interactive tools, practice exercises, and educational resources.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="Syloti Nagri Converter demo: a Bangla sentence is typed in the converter, then the script is switched to show Syloti Nagri examples" width="820" />
+  <img src="docs/demo.gif" alt="Syloti Nagri Converter demo: a Bangla sentence is converted to Syloti Nagri, then converted back to Bangla" width="820" />
 </p>
 
 <p align="center">
